@@ -1,14 +1,10 @@
 # Unicorn Facet
 
-I made Unicorn Facet for [Unicorn Studio](https://www.unicorn.studio/). It’s a sans/serif hybrid inspired by the faceted geometry of GT Cinetype and the flared strokes of typefaces like Ashcroft.
+I designed Unicorn Facet for [Unicorn Studio](https://www.unicorn.studio/) as a hybrid of serif and sans serif forms. Its faceted curves draw on the geometry of GT Cinetype, while its gently flared strokes take inspiration from typefaces such as Ashcroft.
 
 **It’s still a work in progress.**
 
 ![Unicorn Facet in Regular and Medium](images/specimen.svg)
-
-The **o** in “Unicorn” has twelve sides. I drew every curve with short, straight lines that blend together at text sizes. In headlines and wordmarks, the angles stand out.
-
-Most strokes flare slightly at the ends. A few taper to a finer point, like the arm of the **a** and the tail of the **e**.
 
 ## Downloads
 
